@@ -1,0 +1,82 @@
+/* ==========================================================================
+ * Civic Fluid 1.0 — Active Liquid Glass Material Layer
+ * Web-based translucent surface approximation with opaque fallbacks.
+ * ========================================================================== */
+
+.cf-glass {
+  position: relative;
+  background-color: var(--cf-glass-bg);
+  border: 1px solid var(--cf-glass-outer-stroke);
+  box-shadow: var(--cf-glass-shadow);
+  transition:
+    transform var(--cf-duration-fast) var(--cf-ease-spring),
+    background-color var(--cf-duration-fast) var(--cf-ease-standard),
+    border-color var(--cf-duration-fast) var(--cf-ease-standard),
+    box-shadow var(--cf-duration-normal) var(--cf-ease-standard);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .cf-glass {
+    -webkit-backdrop-filter: blur(var(--cf-glass-blur)) saturate(var(--cf-glass-saturate));
+    backdrop-filter: blur(var(--cf-glass-blur)) saturate(var(--cf-glass-saturate));
+  }
+}
+
+.cf-glass--subtle {
+  background-color: var(--cf-glass-bg-subtle);
+}
+
+.cf-glass--strong {
+  background-color: var(--cf-glass-bg-strong);
+}
+
+/* Pointer-responsive local highlight (Enhanced & Balanced only, disabled in Essential) */
+.cf-glass-interactive {
+  overflow: hidden;
+  --pointer-x: 50%;
+  --pointer-y: 50%;
+  --pointer-active: 0;
+}
+
+.cf-glass-interactive::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: var(--pointer-active);
+  background: radial-gradient(
+    180px circle at var(--pointer-x) var(--pointer-y),
+    var(--cf-glass-pointer-glow),
+    transparent 70%
+  );
+  transition: opacity var(--cf-duration-normal) var(--cf-ease-standard);
+}
+
+[data-material-quality='essential'] .cf-glass-interactive::before,
+[data-reduced-transparency='true'] .cf-glass-interactive::before {
+  display: none;
+}
+
+/* Press compression & hover lift */
+.cf-glass-pressable:hover:not(:disabled):not([aria-disabled='true']) {
+  transform: translateY(-1px);
+}
+
+.cf-glass-pressable:active:not(:disabled):not([aria-disabled='true']) {
+  transform: scale(0.98);
+}
+
+[data-reduced-motion='true'] .cf-glass-pressable:hover,
+[data-reduced-motion='true'] .cf-glass-pressable:active,
+[data-material-quality='essential'] .cf-glass-pressable:hover,
+[data-material-quality='essential'] .cf-glass-pressable:active {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cf-glass-pressable:hover,
+  .cf-glass-pressable:active {
+    transform: none;
+  }
+}

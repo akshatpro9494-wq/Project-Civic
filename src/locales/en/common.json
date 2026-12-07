@@ -1,0 +1,202 @@
+{
+  "brand": {
+    "name": "civic.",
+    "tagline": "Independent AI Citizen Assistance",
+    "disclaimer": "civic. is an independent citizen assistance service, not an official government application."
+  },
+  "nav": {
+    "home": "Home",
+    "assistant": "Assistant",
+    "resources": "Resources",
+    "extensions": "Extensions",
+    "myReports": "My Reports",
+    "settings": "Settings",
+    "howItWorks": "How It Works",
+    "privacy": "Privacy",
+    "signIn": "Sign In",
+    "primaryNavLabel": "Primary navigation",
+    "mobileNavLabel": "Mobile navigation"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "hi": "हिन्दी"
+  },
+  "home": {
+    "heroEyebrow": "Citizen Assistance & Grievance Platform",
+    "heroTitle": "Every problem. A way forward.",
+    "heroSubtitle": "Describe a civic, safety, health-awareness, or education issue in plain words. Get structured next steps and prepare official grievance drafts without losing your way.",
+    "composerPlaceholder": "Describe the issue you are facing (for example: street lighting out on MG Road for 2 weeks, or school scholarship portal error)...",
+    "composerInputLabel": "Describe your problem",
+    "getAssistance": "Get assistance",
+    "categoriesHeading": "Focus areas",
+    "categories": {
+      "education": {
+        "title": "Education",
+        "description": "School access, scholarships, certificates, and public learning support."
+      },
+      "health_awareness": {
+        "title": "Health Awareness",
+        "description": "Public health guidance, clinic directories, and awareness resources."
+      },
+      "public_safety": {
+        "title": "Public Safety",
+        "description": "Hazard reporting, emergency contacts, and local safety escalation."
+      },
+      "civic_issues": {
+        "title": "Civic Issues",
+        "description": "Water, sanitation, roads, electricity, and municipal grievances."
+      }
+    },
+    "bridge": {
+      "eyebrow": "Grievance Bridge",
+      "title": "Prepare locally. Submit on official portals yourself.",
+      "description": "civic. helps structure your complaint draft and guides you to the right official portal. You always review every field and submit manually—never automated behind your back.",
+      "exploreExtensions": "Explore browser extensions",
+      "learnHowItWorks": "See how it works"
+    }
+  },
+  "assistant": {
+    "title": "AI Assistant",
+    "newConversation": "New conversation",
+    "conversationsHeading": "Conversations",
+    "emptyTitle": "Start a structured assistance session",
+    "emptyDescription": "Describe your issue below or transfer a draft from the homepage. Server-side Claude AI integration will be connected in Google AI Studio.",
+    "unavailableTitle": "AI integration pending (Stage 1 foundation)",
+    "unavailableDescription": "No simulated AI responses are generated in Stage 1. Your draft is preserved locally in this session until the backend Claude service is connected.",
+    "composerPlaceholder": "Type your question or issue details...",
+    "send": "Send",
+    "draftAttached": "Draft transferred from homepage"
+  },
+  "extensions": {
+    "eyebrow": "Companion Extensions",
+    "title": "Extension Download Center",
+    "subtitle": "Optional Manifest V3 browser extensions for Opera GX, Google Chrome, and Microsoft Edge will help fill citizen-approved fields on supported official grievance portals.",
+    "statusUnavailable": "Downloads unavailable in Stage 1",
+    "statusNote": "Extension ZIP packages are not yet built. Real, signed artifacts and runtime connection detection will be added in Google AI Studio.",
+    "connectionLabel": "Connection status",
+    "connectionUnavailable": "Detection pending Stage 2+",
+    "downloadUnavailable": "Package pending",
+    "setupGuide": "View installation instructions",
+    "targets": {
+      "opera_gx": {
+        "name": "Opera GX",
+        "description": "Chromium-based Manifest V3 target with sidebar and tab handoff support."
+      },
+      "chrome": {
+        "name": "Google Chrome",
+        "description": "Standard Manifest V3 target for desktop Chrome."
+      },
+      "edge": {
+        "name": "Microsoft Edge",
+        "description": "Chromium-based Manifest V3 target for Microsoft Edge."
+      }
+    },
+    "safetyNoteTitle": "Citizen approval & manual submission",
+    "safetyNoteBody": "Extensions will only activate on explicitly supported portals after you review and approve the fields. OTPs, CAPTCHAs, and final submission always remain manual.",
+    "setup": {
+      "title": "Extension Installation Instructions",
+      "subtitle": "How companion extensions will be installed and connected once Stage 2+ packages are published.",
+      "steps": [
+        "Download the verified ZIP or store package for Opera GX, Google Chrome, or Microsoft Edge.",
+        "Follow browser extension prompts and grant only the narrowly scoped portal permissions.",
+        "Return to civic. to verify connection status before initiating any grievance handoff."
+      ]
+    }
+  },
+  "settings": {
+    "title": "Appearance & Accessibility",
+    "subtitle": "Preferences are saved locally in your browser without requiring sign-in.",
+    "theme": {
+      "title": "Theme",
+      "description": "Choose light, dark, or match your device setting.",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "material": {
+      "title": "Liquid Glass Material Quality",
+      "description": "Adjust translucency, blur, and pointer lighting depth for your device.",
+      "enhanced": "Enhanced",
+      "balanced": "Balanced",
+      "essential": "Essential",
+      "hints": {
+        "enhanced": "Higher-quality blur, richer optical depth, and dynamic pointer highlights.",
+        "balanced": "Moderate blur and simplified highlights for smooth everyday performance.",
+        "essential": "Opaque high-contrast surfaces with no backdrop blur or optical effects."
+      }
+    },
+    "accessibility": {
+      "title": "Motion & Transparency",
+      "reducedMotion": "Reduce motion",
+      "reducedMotionDesc": "Minimizes transitions and spring animations across the interface.",
+      "reducedTransparency": "Reduce transparency",
+      "reducedTransparencyDesc": "Replaces translucent Liquid Glass surfaces with solid backgrounds."
+    },
+    "language": {
+      "title": "Interface Language",
+      "description": "Switch between English and Hindi across Stage 1 screens."
+    }
+  },
+  "pending": {
+    "badge": "Stage 1 Structural Shell",
+    "integrationNote": "Functional backend, AI, or Firestore integrations for this route will be implemented in Google AI Studio.",
+    "backHome": "Return to Home"
+  },
+  "routes": {
+    "report": {
+      "title": "Problem Reporting",
+      "description": "Structured intake for categorizing issues, urgency, and location hints."
+    },
+    "reportReview": {
+      "title": "Grievance Review",
+      "description": "Review and approve every field of your generated grievance draft before portal handoff."
+    },
+    "actionPlan": {
+      "title": "Practical Solution Steps",
+      "description": "Three clear, actionable steps tailored to your described issue."
+    },
+    "resources": {
+      "title": "Verified Resource Directory",
+      "description": "Searchable directory of verified public helplines, departments, and citizen services."
+    },
+    "community": {
+      "title": "Community Analytics",
+      "description": "Anonymized aggregate trends across civic categories. No personal data is shown."
+    },
+    "myReports": {
+      "title": "Personal Report History",
+      "description": "Track your local drafts, portal handoffs, and user-reported submissions."
+    },
+    "howItWorks": {
+      "title": "How civic. Works",
+      "description": "From plain-language description to three practical steps and citizen-approved grievance handoff."
+    },
+    "signin": {
+      "title": "Sign In",
+      "description": "Optional Firebase Authentication will be enabled in Stage 2+ to sync report history across devices."
+    },
+    "privacy": {
+      "title": "Privacy & Data Boundaries",
+      "description": "civic. does not auto-save sensitive grievance drafts without consent, never bypasses OTP or CAPTCHA, and is not affiliated with any government body."
+    },
+    "admin": {
+      "title": "Restricted Administration",
+      "description": "Administration tools are disabled in Stage 1 until real server-side authorization is configured."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The requested route does not exist on this platform."
+    }
+  },
+  "feedback": {
+    "errorTitle": "Something went wrong",
+    "errorDescription": "An unexpected interface error occurred. You can reload the page safely.",
+    "reload": "Reload page",
+    "on": "On",
+    "off": "Off"
+  },
+  "footer": {
+    "copyright": "civic. — Stage 1 Foundation"
+  }
+}
